@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+warehouse.db
+data/incoming/*.csv
+reports/*.csv
+.env
+*.ini
